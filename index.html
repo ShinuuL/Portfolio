@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel Garcia | Portfólio</title>
+  <meta name="description" content="Portfólio de Gabriel Garcia — Analista de Suporte em transição para Desenvolvedor. Python, APIs, React, Tauri e Supabase, com debug baseado em evidência e causa raiz documentada.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%237c9cff'/%3E%3Ctext%20x='32'%20y='45'%20font-family='monospace'%20font-size='36'%20font-weight='bold'%20text-anchor='middle'%20fill='%230b0f1a'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">GG<span class="brand-dot">.</span></a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#sobre"><span data-pt="Sobre" data-en="About">Sobre</span></a>
+        <a href="#projetos"><span data-pt="Projetos" data-en="Projects">Projetos</span></a>
+        <a href="#skills"><span data-pt="Skills" data-en="Skills">Skills</span></a>
+        <a href="#contato"><span data-pt="Contato" data-en="Contact">Contato</span></a>
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Mudar idioma para inglês">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="container">
+        <p class="hero-kicker" data-pt="Analista de Suporte I @ Mastersys" data-en="Support Analyst I @ Mastersys">Analista de Suporte I @ Mastersys</p>
+        <h1>Gabriel Garcia</h1>
+        <p class="hero-headline" data-pt="Analista de Suporte em transição para Desenvolvedor — Python · APIs · React" data-en="Support Analyst transitioning into Development — Python · APIs · React">Analista de Suporte em transição para Desenvolvedor — Python · APIs · React</p>
+        <p class="hero-sub" data-pt="Debug com evidência (logcat, console, git) e causa raiz documentada em wiki pessoal." data-en="Evidence-based debugging (logcat, console, git) with root causes documented in a personal wiki.">Debug com evidência (logcat, console, git) e causa raiz documentada em wiki pessoal.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#projetos"><span data-pt="Ver projetos" data-en="View projects">Ver projetos</span></a>
+          <a class="btn btn-ghost" href="#contato"><span data-pt="Entrar em contato" data-en="Get in touch">Entrar em contato</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section section--alt">
+      <div class="container">
+        <h2><span data-pt="Sobre" data-en="About">Sobre</span></h2>
+        <p data-pt="Sou Analista de Suporte I na Mastersys, onde resolvo problemas técnicos todos os dias. Foi esse contato constante com bugs que acendeu meu interesse em construir software — não apenas consertá-lo. Meu diferencial: debug com evidência, usando logcat, console e git até chegar à causa raiz, sempre documentada em uma wiki pessoal." data-en="I'm a Support Analyst I at Mastersys, solving technical problems every day. That constant exposure to bugs sparked my interest in building software — not just fixing it. My differentiator: evidence-based debugging, using logcat, console and git down to the root cause, always documented in a personal wiki.">Sou Analista de Suporte I na Mastersys, onde resolvo problemas técnicos todos os dias. Foi esse contato constante com bugs que acendeu meu interesse em construir software — não apenas consertá-lo. Meu diferencial: debug com evidência, usando logcat, console e git até chegar à causa raiz, sempre documentada em uma wiki pessoal.</p>
+        <p data-pt="Em transição para desenvolvimento, transformo essa experiência em projetos práticos que unem suporte e engenharia: um app financeiro multiplataforma em Tauri 2 + React, um PWA completo para casais com Supabase e um validador de NF-e em Python que traduz erros técnicos em linguagem de negócio." data-en="Transitioning into development, I turn that experience into practical projects that bridge support and engineering: a cross-platform finance app built with Tauri 2 + React, a full-featured couples PWA powered by Supabase, and a Python NF-e validator that translates technical errors into business language.">Em transição para desenvolvimento, transformo essa experiência em projetos práticos que unem suporte e engenharia: um app financeiro multiplataforma em Tauri 2 + React, um PWA completo para casais com Supabase e um validador de NF-e em Python que traduz erros técnicos em linguagem de negócio.</p>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section">
+      <div class="container">
+        <h2><span data-pt="Projetos" data-en="Projects">Projetos</span></h2>
+
+        <div class="projects-grid">
+
+          <article class="card project-card">
+            <h3>Controle de Gastos</h3>
+            <p class="card-desc" data-pt="App financeiro para desktop e Android, com migrações SQLite versionadas (sqlx). Crash de checksum resolvido via logcat + git, com causa raiz documentada." data-en="Finance app for desktop and Android, with versioned SQLite migrations (sqlx). Checksum crash solved via logcat + git, root cause documented.">App financeiro para desktop e Android, com migrações SQLite versionadas (sqlx). Crash de checksum resolvido via logcat + git, com causa raiz documentada.</p>
+            <ul class="tags">
+              <li>Tauri 2 (Rust)</li>
+              <li>React 19</li>
+              <li>TypeScript</li>
+              <li>Tailwind 4</li>
+              <li>SQLite · sqlx</li>
+            </ul>
+            <a class="card-link" href="https://github.com/ShinuuL/Controle-de-Gastos---Turi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </article>
+
+          <article class="card project-card">
+            <h3>CoupleSpace (PWA CS)</h3>
+            <p class="card-desc" data-pt="PWA para casais com atualização automática (Workbox), push notifications e integração Spotify via SDK + OAuth." data-en="Couples PWA with automatic updates (Workbox), push notifications and Spotify integration via SDK + OAuth.">PWA para casais com atualização automática (Workbox), push notifications e integração Spotify via SDK + OAuth.</p>
+            <ul class="tags">
+              <li>React 19</li>
+              <li>Vite</li>
+              <li>Supabase</li>
+              <li>Zustand</li>
+              <li>Spotify SDK</li>
+              <li>Workbox</li>
+            </ul>
+            <a class="card-link" href="https://github.com/ShinuuL/PWA-CS" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </article>
+
+          <article class="card project-card">
+            <h3>nfe_validator</h3>
+            <p class="card-desc" data-pt="Validador de XML de NF-e contra o XSD v4.00 que traduz erros técnicos para linguagem de negócio, com saída JSON via CLI." data-en="NF-e XML validator against XSD v4.00 that translates technical errors into business language, with JSON output via CLI.">Validador de XML de NF-e contra o XSD v4.00 que traduz erros técnicos para linguagem de negócio, com saída JSON via CLI.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>lxml</li>
+              <li>XSD NF-e v4.00</li>
+              <li>CLI JSON</li>
+            </ul>
+            <span class="card-link card-link--muted" data-pt="Sem repositório público" data-en="No public repository">Sem repositório público</span>
+          </article>
+
+        </div>
+
+        <p class="side-note" data-pt="Outros projetos: MasterDesk (Tauri/ADRs), TradutorDGames, um jogo em Godot e um Desk-Pet." data-en="Other projects: MasterDesk (Tauri/ADRs), TradutorDGames, a Godot game and a Desk-Pet.">Outros projetos: MasterDesk (Tauri/ADRs), TradutorDGames, um jogo em Godot e um Desk-Pet.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <h2><span data-pt="Skills" data-en="Skills">Skills</span></h2>
+        <div class="skill-groups">
+
+          <div class="skill-group">
+            <h3 data-pt="Linguagens" data-en="Languages">Linguagens</h3>
+            <ul class="chips">
+              <li>Python</li>
+              <li>TypeScript</li>
+              <li>SQL</li>
+              <li>Rust (Tauri)</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-pt="Frontend" data-en="Frontend">Frontend</h3>
+            <ul class="chips">
+              <li>React</li>
+              <li>Tailwind</li>
+              <li>PWA (Workbox)</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3><span data-pt="Backend &amp; Dados" data-en="Backend &amp; Data">Backend &amp; Dados</span></h3>
+            <ul class="chips">
+              <li>REST APIs</li>
+              <li>PostgreSQL</li>
+              <li>SQLite (sqlx)</li>
+              <li>Supabase</li>
+              <li data-pt="Django/FastAPI (estudo)" data-en="Django/FastAPI (studying)">Django/FastAPI (estudo)</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3><span data-pt="Ferramentas &amp; Cloud" data-en="Tools &amp; Cloud">Ferramentas &amp; Cloud</span></h3>
+            <ul class="chips">
+              <li>Git</li>
+              <li>Linux</li>
+              <li data-pt="Azure/AWS (noções)" data-en="Azure/AWS (basics)">Azure/AWS (noções)</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <div class="container">
+        <h2><span data-pt="Contato" data-en="Contact">Contato</span></h2>
+        <p data-pt="Vamos conversar? Me chame no LinkedIn ou confira meu código no GitHub." data-en="Let's talk? Reach out on LinkedIn or check out my code on GitHub.">Vamos conversar? Me chame no LinkedIn ou confira meu código no GitHub.</p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="https://linkedin.com/in/gabriel-garcia-dev/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/ShinuuL" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Gabriel Garcia</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
