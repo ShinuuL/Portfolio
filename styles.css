@@ -238,6 +238,10 @@ body {
   gap: 1.25rem;
 }
 
+.section-lead {
+  margin-bottom: 1.6rem;
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -345,6 +349,65 @@ body {
   margin-top: 1.4rem;
   color: var(--muted);
   font-size: 0.92rem;
+}
+
+.more-projects {
+  margin-top: 3rem;
+}
+
+.project-list-heading {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.project-list {
+  display: grid;
+  gap: 0.8rem;
+  list-style: none;
+}
+
+.project-list-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(190px, 1fr) auto;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.2rem 1.35rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-list-item:hover {
+  transform: translateY(-2px);
+  border-color: rgba(232, 173, 69, 0.58);
+  box-shadow: var(--shadow);
+}
+
+.project-list-copy h4 {
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+}
+
+.section .project-list-desc,
+.section .project-list-evidence {
+  max-width: none;
+  margin: 0;
+  font-size: 0.87rem;
+}
+
+.section .project-list-evidence {
+  margin-top: 0.35rem;
+  color: var(--accent-strong);
+  font-size: 0.8rem;
+}
+
+.project-list-tags {
+  align-content: center;
+}
+
+.project-list-link {
+  white-space: nowrap;
 }
 
 .inline-link {
@@ -492,6 +555,21 @@ body {
   .hero::before {
     width: 70vw;
     right: -30vw;
+  }
+}
+
+@media (max-width: 760px) {
+  .project-list-item {
+    grid-template-columns: 1fr auto;
+    gap: 0.9rem 1rem;
+  }
+
+  .project-list-copy {
+    grid-column: 1 / -1;
+  }
+
+  .project-list-link {
+    justify-self: end;
   }
 }
 

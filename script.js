@@ -58,7 +58,9 @@
     window.matchMedia &&
     !window.matchMedia('(prefers-reduced-motion: reduce)').matches
   ) {
-    var revealElements = document.querySelectorAll('.hero .container, .section, .project-card');
+    var revealElements = document.querySelectorAll(
+      '.hero .container, .section, .project-card, .project-list-item'
+    );
     var observer = new IntersectionObserver(function (entries, activeObserver) {
       for (var i = 0; i < entries.length; i++) {
         if (entries[i].isIntersecting) {
