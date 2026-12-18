@@ -1,6 +1,6 @@
 /* ============================================================
    Portfólio Gabriel Garcia — dark theme
-   Accent: violet + mint · Grid responsivo (640px / 960px)
+   Accent: graphite + amber · Grid responsivo (640px / 960px)
    ============================================================ */
 
 *,
@@ -12,17 +12,17 @@
 }
 
 :root {
-  --bg: #090b14;
-  --bg-alt: #10121e;
-  --surface: #171a2a;
-  --border: #2a2e43;
-  --text: #f4f3fa;
-  --muted: #a9aec2;
-  --accent: #b49bff;
-  --accent-strong: #d2c4ff;
-  --accent-mint: #64e6c6;
+  --bg: #111315;
+  --bg-alt: #181b1e;
+  --surface: #202428;
+  --border: #353a3f;
+  --text: #f3f1ec;
+  --muted: #b4b1a9;
+  --accent: #e8ad45;
+  --accent-strong: #ffd27b;
+  --accent-glow: #f6c76d;
   --radius: 12px;
-  --shadow: 0 16px 40px rgba(0, 0, 0, 0.38);
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
 }
 
 html {
@@ -53,7 +53,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(9, 11, 20, 0.86);
+  background: rgba(17, 19, 21, 0.88);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
 }
@@ -108,7 +108,7 @@ body {
 }
 
 .lang-btn:hover {
-  background: rgba(180, 155, 255, 0.14);
+  background: rgba(232, 173, 69, 0.14);
   color: var(--accent-strong);
 }
 
@@ -119,8 +119,8 @@ body {
   overflow: hidden;
   padding: 5.5rem 0 4rem;
   background:
-    radial-gradient(60% 80% at 80% 10%, rgba(180, 155, 255, 0.13), transparent 70%),
-    radial-gradient(50% 70% at 10% 90%, rgba(100, 230, 198, 0.07), transparent 70%);
+    radial-gradient(60% 80% at 80% 10%, rgba(232, 173, 69, 0.14), transparent 70%),
+    radial-gradient(50% 70% at 10% 90%, rgba(246, 199, 109, 0.06), transparent 70%);
 }
 
 .hero::before {
@@ -132,7 +132,7 @@ body {
   width: min(38vw, 30rem);
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(100, 230, 198, 0.16), rgba(180, 155, 255, 0.12) 42%, transparent 70%);
+  background: radial-gradient(circle, rgba(246, 199, 109, 0.16), rgba(232, 173, 69, 0.12) 42%, transparent 70%);
   filter: blur(8px);
   animation: ambient-float 12s ease-in-out infinite alternate;
 }
@@ -181,7 +181,7 @@ body {
 
 .btn-primary {
   background: var(--accent);
-  color: #100d1c;
+  color: #1b150b;
 }
 
 .btn-primary:hover {
@@ -252,7 +252,7 @@ body {
 .card:hover {
   transform: translateY(-5px); /* hover lift */
   box-shadow: var(--shadow);
-  border-color: rgba(180, 155, 255, 0.58);
+  border-color: rgba(232, 173, 69, 0.58);
 }
 
 .card h3 {
@@ -276,9 +276,9 @@ body {
   font-size: 0.75rem;
   padding: 0.22rem 0.6rem;
   border-radius: 999px;
-  background: rgba(180, 155, 255, 0.11);
+  background: rgba(232, 173, 69, 0.11);
   color: var(--accent-strong);
-  border: 1px solid rgba(180, 155, 255, 0.24);
+  border: 1px solid rgba(232, 173, 69, 0.24);
 }
 
 .card-link {
@@ -321,7 +321,7 @@ body {
 
 .project-details summary::after {
   content: "+";
-  color: var(--accent-mint);
+  color: var(--accent-glow);
   font-size: 1.15rem;
   line-height: 1;
   transition: transform 0.2s ease;
