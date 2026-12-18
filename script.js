@@ -52,4 +52,26 @@
       applyLang(currentLang() === 'en' ? 'pt' : 'en');
     });
   }
+
+  if (
+    window.IntersectionObserver &&
+    window.matchMedia &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ) {
+    var revealElements = document.querySelectorAll('.hero .container, .section, .project-card');
+    var observer = new IntersectionObserver(function (entries, activeObserver) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) {
+          entries[i].target.classList.add('is-visible');
+          activeObserver.unobserve(entries[i].target);
+        }
+      }
+    }, { threshold: 0.12, rootMargin: '0px 0px -32px 0px' });
+
+    document.body.classList.add('motion-enabled');
+    for (var j = 0; j < revealElements.length; j++) {
+      revealElements[j].classList.add('reveal-on-scroll');
+      observer.observe(revealElements[j]);
+    }
+  }
 })();

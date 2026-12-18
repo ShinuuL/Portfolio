@@ -1,6 +1,6 @@
 /* ============================================================
    Portfólio Gabriel Garcia — dark theme
-   Accent: #7c9cff · Grid responsivo (640px / 960px)
+   Accent: violet + mint · Grid responsivo (640px / 960px)
    ============================================================ */
 
 *,
@@ -12,16 +12,17 @@
 }
 
 :root {
-  --bg: #0b0f1a;
-  --bg-alt: #101627;
-  --surface: #151d31;
-  --border: #24304d;
-  --text: #e7ecf7;
-  --muted: #9aa6c0;
-  --accent: #7c9cff;
-  --accent-strong: #9db4ff;
+  --bg: #090b14;
+  --bg-alt: #10121e;
+  --surface: #171a2a;
+  --border: #2a2e43;
+  --text: #f4f3fa;
+  --muted: #a9aec2;
+  --accent: #b49bff;
+  --accent-strong: #d2c4ff;
+  --accent-mint: #64e6c6;
   --radius: 12px;
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.38);
 }
 
 html {
@@ -52,7 +53,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(11, 15, 26, 0.85);
+  background: rgba(9, 11, 20, 0.86);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
 }
@@ -107,16 +108,33 @@ body {
 }
 
 .lang-btn:hover {
-  background: rgba(124, 156, 255, 0.14);
+  background: rgba(180, 155, 255, 0.14);
   color: var(--accent-strong);
 }
 
 /* ---------- Hero ---------- */
 .hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   padding: 5.5rem 0 4rem;
   background:
-    radial-gradient(60% 80% at 80% 10%, rgba(124, 156, 255, 0.12), transparent 70%),
-    radial-gradient(50% 70% at 10% 90%, rgba(124, 156, 255, 0.07), transparent 70%);
+    radial-gradient(60% 80% at 80% 10%, rgba(180, 155, 255, 0.13), transparent 70%),
+    radial-gradient(50% 70% at 10% 90%, rgba(100, 230, 198, 0.07), transparent 70%);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -8rem;
+  right: -3rem;
+  width: min(38vw, 30rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(100, 230, 198, 0.16), rgba(180, 155, 255, 0.12) 42%, transparent 70%);
+  filter: blur(8px);
+  animation: ambient-float 12s ease-in-out infinite alternate;
 }
 
 .hero-kicker {
@@ -163,7 +181,7 @@ body {
 
 .btn-primary {
   background: var(--accent);
-  color: #0b0f1a;
+  color: #100d1c;
 }
 
 .btn-primary:hover {
@@ -234,7 +252,7 @@ body {
 .card:hover {
   transform: translateY(-5px); /* hover lift */
   box-shadow: var(--shadow);
-  border-color: rgba(124, 156, 255, 0.55);
+  border-color: rgba(180, 155, 255, 0.58);
 }
 
 .card h3 {
@@ -258,9 +276,9 @@ body {
   font-size: 0.75rem;
   padding: 0.22rem 0.6rem;
   border-radius: 999px;
-  background: rgba(124, 156, 255, 0.12);
+  background: rgba(180, 155, 255, 0.11);
   color: var(--accent-strong);
-  border: 1px solid rgba(124, 156, 255, 0.25);
+  border: 1px solid rgba(180, 155, 255, 0.24);
 }
 
 .card-link {
@@ -268,6 +286,7 @@ body {
   text-decoration: none;
   font-weight: 600;
   font-size: 0.9rem;
+  margin-top: auto;
 }
 
 .card-link:hover {
@@ -277,6 +296,49 @@ body {
 .card-link--muted {
   color: var(--muted);
   font-weight: 400;
+}
+
+.project-details {
+  border-top: 1px solid var(--border);
+  padding-top: 0.7rem;
+}
+
+.project-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--accent-strong);
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 600;
+  list-style: none;
+}
+
+.project-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.project-details summary::after {
+  content: "+";
+  color: var(--accent-mint);
+  font-size: 1.15rem;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.project-details[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.project-details p {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.project-details[open] p {
+  animation: details-enter 0.24s ease both;
 }
 
 .side-note {
@@ -341,6 +403,52 @@ body {
   text-align: center;
 }
 
+/* ---------- Motion ---------- */
+@keyframes ambient-float {
+  from {
+    transform: translate3d(0, 0, 0) scale(0.96);
+  }
+
+  to {
+    transform: translate3d(-1.5rem, 1rem, 0) scale(1.04);
+  }
+}
+
+@keyframes details-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.motion-enabled .reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.motion-enabled .reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.motion-enabled .project-card:nth-child(2) {
+  transition-delay: 70ms;
+}
+
+.motion-enabled .project-card:nth-child(3) {
+  transition-delay: 140ms;
+}
+
+.motion-enabled .project-card:nth-child(4) {
+  transition-delay: 210ms;
+}
+
 /* ---------- Responsivo ---------- */
 @media (max-width: 960px) {
   .hero {
@@ -379,6 +487,11 @@ body {
 
   .section {
     padding: 2.6rem 0;
+  }
+
+  .hero::before {
+    width: 70vw;
+    right: -30vw;
   }
 }
 
