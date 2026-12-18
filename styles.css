@@ -285,6 +285,15 @@ body {
   font-size: 0.92rem;
 }
 
+.inline-link {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.inline-link:hover {
+  text-decoration: underline;
+}
+
 /* ---------- Skills ---------- */
 .skill-groups {
   display: grid;
